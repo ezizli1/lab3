@@ -1,0 +1,21 @@
+
+body{
+    background-color: white;
+}
+
+.card{
+    width: 600px;
+    margin: none;
+    padding: 30px;
+    background-color: turquoise;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.card h2{
+    color: black;
+}
+
+.card p{
+    color: black;
+}
